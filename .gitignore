@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+project/memory/store.json
+project/core/logs.jsonl
